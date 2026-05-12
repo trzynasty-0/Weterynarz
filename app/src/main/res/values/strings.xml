@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Formularz</string>
+    <string-array name="zwierzeta">
+        <item>Kot</item>
+        <item>Pies</item>
+        <item>Świnka morska</item>
+
+    </string-array>
+</resources>
